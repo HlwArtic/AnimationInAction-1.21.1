@@ -1,19 +1,26 @@
 # Animation in Action - Fabric 1.21.1
 
-Port of the Forge 1.8.9 (Fakepixel Skyblock) mod to **Minecraft 1.21.1 / Fabric**. Needs Fabric Loader 0.15.11+, Fabric API and Java 21.
+Hlw there grinders, now every RNG drop feels like an achievement, more than just a chat message!      
+I will make sure that your dopamine receptors actually pump dopamine when you drop a Rng xd
 
-Every rare drop in chat gets its own reveal animation: pop-in, spinning item (custom head or extruded 3D item), rarity-coloured rays and sparkles, name + rarity text, flash, sound. 204 drops, each with its own on/off switch and rarity override.
 
-* `/aia` or **Right Shift** - config GUI
-* `/aia test <id> [rarity]` - preview any drop (Tab completes ids/rarities)
-* `/aia sound` - test the sound, `/aia debug` - log chat lines to `config/animationinaction/chatlog.txt`
-* Config: `config/animationinaction/animationinaction.cfg` (same layout as the 1.8.9 file)
+## Features
+1. 200+ items (slayers, dungeons, dragon armours, fishing, farming, mining, dyes, pets and more) have their own animation.
+2. Every item animation can be toggled based on your liking (dyes and dragon armours have a common toggle)
+3. The item pops up with a custom sound (sound inspired from subway surfers mystery box opening sound)
+4. A pasted fake drop message OR other players drops doesn’t trigger the animation for you, ONLY YOURS <3
+5. Has a Snow themed UI, cuz why not
+6. Pretty much everything is configurable - (flash, background dim, sound and volume, animation length, item size, spin speed, ray strength, and queue limit)
+7. Very lightweight, hence mobile players can use it too without any lag issues.
 
-## Building
-Push this folder to GitHub: the **Build mod** workflow runs, then download the artifact `AnimationInAction-Fabric-1.21.1` (the jar is inside).
-Locally: `./gradlew build` (JDK 21+) -> `build/libs/AnimationInAction-Fabric-1.21.1-1.0.0.jar`.
+/aia opens up the UI for the mod. 
 
-## Notes
-* Items flagged `pickup` in `drops.tsv` (Summoning Eye, Emperor's Skull, Dark Candy) get their animation when they land in your inventory - their chat line (if the server sends one) is ignored, so each drop animates exactly once. Item moves inside menus, closing a menu, throwing an item and picking it back up, joining a world and `/pickupstash` are ignored. Toggle: "Detect drops without chat message" in the config GUI (turn it off and these items use their chat line again).
-* Player-head drops download their skin from textures.minecraft.net once and cache it in `config/animationinaction/skins/`. Until a skin is loaded a grey cube is shown.
-* The two Fakepixel-only items (Shard of Pure Wisdom, Piece of Skyblock Code) use your real inventory copy if you have it, otherwise the bundled head.
+
+## Download 
+[Click Here](https://github.com/HlwArtic/AnimationInAction-1.21.1/releases/download/Aia/AnimationInAction-1.21.1.jar)
+Place it in your mods folder :D
+
+
+## Note That:
+--> The mod is primarily built for Fakepixel 1.21.1 Fabric       
+--> Some drops like dragon armours, some mining/fishing items are not thoroughly tested, hit my dms on dc (wolfcut_shwty) if you face any missing item animation with the log file or via /aia debug
