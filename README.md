@@ -6,12 +6,13 @@ I will make sure that your dopamine receptors actually pump dopamine when you dr
 
 ## Features
 1. 200+ items (slayers, dungeons, dragon armours, fishing, farming, mining, dyes, pets and more) have their own animation.
-2. Every item animation can be toggled based on your liking (dyes and dragon armours have a common toggle)
-3. The item pops up with a custom sound (sound inspired from subway surfers mystery box opening sound)
-4. A pasted fake drop message OR other players drops doesn’t trigger the animation for you, ONLY YOURS <3
-5. Has a Snow themed UI, cuz why not
-6. Pretty much everything is configurable - (flash, background dim, sound and volume, animation length, item size, spin speed, ray strength, and queue limit)
-7. Very lightweight, hence mobile players can use it too without any lag issues.
+2. Just ring drops? No. Claiming coins from bazaar or Auction also has a animation.
+3. Every item animation can be toggled based on your liking (dyes and dragon armours have a common toggle)
+4. The item pops up with a custom sound (sound inspired from subway surfers mystery box opening sound)
+5. A pasted fake drop message OR other players drops doesn’t trigger the animation for you, ONLY YOURS <3
+6. Has a Snow themed UI, cuz why not
+7. Pretty much everything is configurable - (flash, background dim, sound and volume, animation length, item size, spin speed, ray strength, and queue limit)
+8. Very lightweight, hence mobile players can use it too without any lag issues.
 
 /aia opens up the UI for the mod. 
 
