@@ -18,9 +18,13 @@ I will make sure that your dopamine receptors actually pump dopamine when you dr
 
 ## Download 
 [Click Here](https://github.com/HlwArtic/AnimationInAction-1.21.1/releases/download/Aia/AnimationInAction-1.21.1.jar)
-Place it in your mods folder :D
+
+[CurseForge](https://www.curseforge.com/members/coldpillows/projects) 
 
 
 ## Note That:
 --> The mod is primarily built for Fakepixel 1.21.1 Fabric       
 --> Some drops like dragon armours, some mining/fishing items are not thoroughly tested, hit my dms on dc (wolfcut_shwty) if you face any missing item animation with the log file or via /aia debug
+
+Do not download the jar file from the actions tab or source file from this repo- currently they are not up to date 
+Use the download link given above OR install it from the 'release' tab
