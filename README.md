@@ -6,7 +6,7 @@ I will make sure that your dopamine receptors actually pump dopamine when you dr
 
 ## Features
 1. 200+ items (slayers, dungeons, dragon armours, fishing, farming, mining, dyes, pets and more) have their own animation.
-2. Just ring drops? No. Claiming coins from bazaar or Auction also has a animation.
+2. Just rng drops? No. Claiming coins from bazaar or Auction also has a animation.
 3. Every item animation can be toggled based on your liking (dyes and dragon armours have a common toggle)
 4. The item pops up with a custom sound (sound inspired from subway surfers mystery box opening sound)
 5. A pasted fake drop message OR other players drops doesn’t trigger the animation for you, ONLY YOURS <3
@@ -21,6 +21,13 @@ I will make sure that your dopamine receptors actually pump dopamine when you dr
 [Click Here](https://github.com/HlwArtic/AnimationInAction-1.21.1/releases/download/Aia/AnimationInAction-1.21.1.jar)
 
 [CurseForge](https://www.curseforge.com/members/coldpillows/projects) 
+
+
+<img width="1440" height="900" alt="Screenshot 2026-12-30 at 9 00 05 AM" src="https://github.com/user-attachments/assets/0d06a745-404f-4aef-89aa-5423b71aaa10" />
+<img width="1440" height="900" alt="Screenshot 2026-12-30 at 8 56 32 AM" src="https://github.com/user-attachments/assets/8bd060b9-4159-4cd4-a8a0-5b8efe912736" />
+<img width="1440" height="900" alt="Screenshot 2026-12-30 at 8 43 20 AM" src="https://github.com/user-attachments/assets/851b6094-e5c4-48d2-8c40-ce26a422009e" />
+<img width="1440" height="900" alt="Screenshot 2026-12-30 at 8 42 46 AM" src="https://github.com/user-attachments/assets/e1d1530f-74d0-45d6-8e8f-b64d3c5e77f3" />
+
 
 
 ## Note That:
