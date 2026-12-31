@@ -36,3 +36,11 @@ I will make sure that your dopamine receptors actually pump dopamine when you dr
 
 Do not download the jar file from the actions tab or source file from this repo- currently they are not up to date 
 Use the download link given above OR install it from the 'release' tab
+
+## License and Credits
+
+### License
+**All Rights Reserved** — Copyright © 2026 **Artic**
+
+See the `LICENSE` file in this repository for full terms. No part of this software or source code may be copied, modified, distributed, or reuploaded without explicit written permission from the authors, except for inclusion in official Modrinth or CurseForge modpacks as outlined above.
+
